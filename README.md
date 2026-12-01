@@ -146,7 +146,7 @@ O projeto possui ainda o comando `npm run web`, mas o fluxo de validação acad�
 
 ### Baixar o aplicativo
 
-Caso não queira instalar dependências, baixe diretamente o APK Android na [versão mais recente](https://github.com/TobiasMaugus/Trabalho-Empreendedorismo/releases/latest).
+Caso não queira instalar dependências, baixe diretamente o APK Android na [versão mais recente](https://github.com/TobiasMaugus/Trabalho-Empreendedorismo/releases/tag/v_2.0).
 
 Transfira o arquivo para o celular e abra-o para instalar.
 O Android poderá solicitar autorização para instalar aplicativos
